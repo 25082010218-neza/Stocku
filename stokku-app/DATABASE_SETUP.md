@@ -58,6 +58,9 @@ dart pub get
 # Jalankan server dengan kredensial MySQL Anda:
 DB_HOST=127.0.0.1 \
 DB_PORT=3306 \
+DB_USER=stokku \
+DB_PASSWORD=123 \
+DB_NAME=stokku \
 DB_NAME=stokku \
 DB_USER=root \
 DB_PASSWORD=password_anda \

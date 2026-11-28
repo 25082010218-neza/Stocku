@@ -14,7 +14,7 @@ Future<void> main() async {
       host: Platform.environment["DB_HOST"] ?? "127.0.0.1",
       port: int.tryParse(Platform.environment["DB_PORT"] ?? "") ?? 3306,
       user: Platform.environment["DB_USER"] ?? "stokku",
-      password: Platform.environment["DB_PASSWORD"] ?? "",
+      password: Platform.environment["DB_PASSWORD"] ?? "123",
       db: Platform.environment["DB_NAME"] ?? "stokku",
     ),
   );
