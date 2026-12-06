@@ -1,4 +1,12 @@
 # Stokku — Aplikasi Inventaris & Penjualan (Desktop Suite)
+Kelompok 1 Alfatihah
+Ketua : Neza Aulia Putri (25082010218) 
+Membimbing setiap anggota untuk merancang aplikasi dekstop, memberikan jobdes ke masing masing anggota, memberikan ide, saran, dan memperhatikan pekerjaan masing masing anggota.
+Hipster : Caraka Bertasbihah (25082010231)
+Membuat tampilan visual sesuai kebutuhan sistem dari aplikasi, menentukan visual yang sesuai dan menarik bagi pengguna nanti.
+Hustler : Fhasya Nadhifa Arsky  (25082010209)
+Membangun rancangan bisnis atas studi kasus yang sudah dipilih supaya aplikasi dapat digunakan sesuai kebutuhan serta menarik pengguna untuk menggunakan aplikasi dengan konsep bisnis yang ditawarkan di dalam aplikasi.
+Hacker : Keisy Rahmawan (25082010239) Bertanggung jawab dalam membuat kode program berdasarkan rancangan aplikasi dekstop yang telah diberikan oleh anggota lain serta melakukan debugging.
 
 Stokku adalah aplikasi inventaris, penjualan, dan pemantauan keuntungan untuk usaha retail ("Toko Kelontong Berkah").
 Aplikasi ini telah dirapikan menjadi struktur folder siap pakai untuk **Aplikasi Desktop** yang dapat langsung dijalankan di **VS Code** (Visual Studio Code).
